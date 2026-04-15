@@ -1,0 +1,12 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "assets",
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "foldIndent": "indent",
+  "showFrontmatter": true,
+  "showInlineTitle": true,
+  "promptDelete": false
+}

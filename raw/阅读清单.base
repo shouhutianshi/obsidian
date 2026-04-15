@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.hasTag("clippings")
+formulas:
+  reading_status: if(description, description, "暂无简介")
+properties:
+  source:
+    displayName: 来源
+  author:
+    displayName: 作者
+  created:
+    displayName: 收藏日期
+  formula.reading_status:
+    displayName: 简介
+views:
+  - type: table
+    name: 全部文章
+    groupBy:
+      property: created
+      direction: DESC
+    order:
+      - file.name
+      - author
+      - source
+      - created

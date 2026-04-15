@@ -1,0 +1,263 @@
+{
+  "main": {
+    "id": "48374f095b3f080a",
+    "type": "split",
+    "children": [
+      {
+        "id": "697502f14c62b8a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf9ccbf05fd67f14",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          },
+          {
+            "id": "261f8fe11efebecd",
+            "type": "leaf",
+            "state": {
+              "type": "smart-release-notes-view",
+              "state": {},
+              "icon": "file-text",
+              "title": "Release Notes"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e36fbefbe2d71f0e",
+    "type": "split",
+    "children": [
+      {
+        "id": "afe9d99a5b2bb353",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3fcc273a120614a9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c01539dbb0d15418",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "79e3d9793db7ac21",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d6b16578a6a30b0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed01b09ed6e7ee92",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f16e0d497811ade1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "ecd613cf6512e27e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "9bc82a14d6656191",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "027786f9d6ae649e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "05b15f29cd757b14",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "3467a370d389e009",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-visualizer",
+              "state": {},
+              "icon": "git-fork",
+              "title": "Smart connections visualizer"
+            }
+          },
+          {
+            "id": "5e192a0bf43af67a",
+            "type": "leaf",
+            "state": {
+              "type": "smart-env-status-view",
+              "state": {},
+              "icon": "gauge",
+              "title": "Smart Environment Status"
+            }
+          },
+          {
+            "id": "e6ed095df52e5461",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "terminal:Open terminal": false,
+      "smart-connections-visualizer:Open smart connections visualizer": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Lookup: Open lookup view": false
+    }
+  },
+  "active": "e6ed095df52e5461",
+  "lastOpenFiles": [
+    "未命名.canvas",
+    "wiki/log.md",
+    "wiki/未命名.base",
+    "CLAUDE.md",
+    "wiki/index.md",
+    "wiki/CLAUDE.md",
+    "wiki/pages/entities/Claude Code.md",
+    "wiki/pages/entities/未命名.md",
+    "wiki/pages/entities/Bun 运行时.md",
+    "wiki/pages/concepts/四级上下文压缩管道.md",
+    "wiki/pages/concepts/上下文架构.md",
+    "wiki/pages/concepts/熵治理.md",
+    "wiki/pages/concepts/架构约束.md",
+    "wiki/pages/topics/AI Coding Agent 架构设计方法论.md",
+    "wiki/raw/Harness工程项目源码分析.md",
+    "2026-04-15.md",
+    "未命名.base",
+    "未命名 2.canvas",
+    "未命名 1.canvas",
+    "wiki/pages/topics/SQL 面试核心知识点.md",
+    "raw/阅读清单.base",
+    "wiki/raw/DeepSeek.md",
+    "wiki/pages/concepts/Prompt Engineering.md",
+    "wiki/pages/concepts/Context Engineering.md",
+    "wiki/pages/concepts/数据库主从复制.md",
+    "wiki/raw/技术教科书：顶级开发团队设计的Harness工程项目源码什么样.md",
+    "Prompt Engineering.md",
+    "wiki/pages/concepts/AutoDream 记忆巩固.md",
+    "wiki/pages/concepts/Fail-Closed 安全模型.md",
+    "Clippings/未命名.base",
+    "wiki/pages/concepts/Harness Engineering.md",
+    "欢迎.md",
+    "数据库学习.base",
+    "raw",
+    "未命名"
+  ]
+}

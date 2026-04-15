@@ -1,0 +1,126 @@
+/*
+ * Baseline Theme - 中文优化
+ * 针对中文排版进行优化，提升阅读体验
+ */
+
+/* ========== 字体优化 ========== */
+/* 使用系统中文字体栈，确保中文显示效果最佳 */
+body {
+  --font-text-override: "PingFang SC", "LXGW WenKai", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-interface-override: "PingFang SC", "LXGW WenKai", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-monospace-override: "JetBrains Mono", "Fira Code", "Menlo", "Source Code Pro", monospace;
+}
+
+/* 标题字体 - 中文使用更有质感的字体 */
+body {
+  --h1-font: var(--font-text-override), "InstrumentSerif", "ChillJinshuSongCompact", serif;
+  --h2-font: var(--font-text-override), "InstrumentSerif", "ChillJinshuSongCompact", serif;
+  --h3-font: var(--font-text-override), "InstrumentSerif", "ChillJinshuSongCompact", serif;
+  --h4-font: var(--font-text-override), "InstrumentSerif", "ChillJinshuSongCompact", serif;
+  --h5-font: var(--font-text-override), "InstrumentSerif", "ChillJinshuSongCompact", serif;
+  --h6-font: var(--font-text-override), "InstrumentSerif", "ChillJinshuSongCompact", serif;
+}
+
+/* ========== 排版优化 ========== */
+/* 中文字体适当增大行高，提升可读性 */
+body {
+  --line-height: 1.8;
+  --line-height-normal: 1.8;
+  --line-height-tight: 1.6;
+  --line-height-title: 1.4;
+  --paragraph-spacing: 0.75em;
+}
+
+/* 标题排版 */
+.markdown-source-view.mod-cm6 .HyperMD-header,
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  letter-spacing: 0.02em;
+}
+
+/* 中文段首缩进（可选，取消注释以启用）*/
+/*
+.markdown-preview-view p,
+.markdown-source-view.mod-cm6 .HyperMD-header + .HyperMD-paragraph {
+  text-indent: 2em;
+}
+*/
+
+/* ========== 标点优化 ========== */
+/* 中英文之间自动添加空格 */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 {
+  text-autospace: ideograph-alpha ideograph-numeric;
+}
+
+/* 禁止标点符号在行首 */
+.markdown-preview-view p,
+.markdown-source-view.mod-cm6 .cm-line {
+  hanging-punctuation: first last;
+}
+
+/* ========== 编辑器宽度优化 ========== */
+/* 调整编辑器内容宽度，中文每行约 40-45 字最佳 */
+body {
+  --file-line-width: 850px;
+}
+
+/* ========== 标签优化 ========== */
+/* 中文标签间距 */
+.tag {
+  letter-spacing: 0.05em;
+}
+
+/* ========== 列表优化 ========== */
+/* 中文列表项间距 */
+.markdown-preview-view .list-collapse-indicator + .list-bullet,
+.markdown-source-view.mod-cm6 .list-bullet {
+  margin-right: 4px;
+}
+
+/* ========== Callout 优化 ========== */
+/* Callout 标题中文支持 */
+.callout-title-inner {
+  font-weight: 600;
+}
+
+/* ========== 代码块优化 ========== */
+/* 代码块字体大小适配 */
+.markdown-preview-view code,
+.markdown-source-view.mod-cm6 .cm-inline-code {
+  font-size: 0.875em;
+}
+
+.markdown-preview-view pre,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock {
+  font-size: 0.875em;
+  line-height: 1.6;
+}
+
+/* ========== 引用块优化 ========== */
+.markdown-preview-view blockquote {
+  border-left-width: 3px;
+}
+
+/* ========== 搜索优化 ========== */
+/* 搜索框中文输入体验 */
+.search-input-container input {
+  font-size: var(--font-ui-medium);
+}
+
+/* ========== 表格优化 ========== */
+.markdown-preview-view table {
+  font-size: var(--font-ui-small);
+}
+
+/* ========== PDF 导出优化 ========== */
+@media print {
+  body {
+    --file-line-width: 100%;
+    --line-height: 1.75;
+  }
+}
